@@ -1,21 +1,21 @@
-# boss-line-20261213
+# A bonus with a meeting attached
 
-[![make.fun · u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70](https://make.fun/badge/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70)
-[![rank](https://make.fun/badge/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70/katsumitasachiko-afk/boss-line-20261213/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70)
-[![reward](https://make.fun/badge/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70/katsumitasachiko-afk/boss-line-20261213/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70)
+[![make.fun bounty](https://make.fun/badge/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70)
+[![Entry rank](https://make.fun/badge/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70/katsumitasachiko-afk/boss-line-20261213/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70)
+[![Entry reward](https://make.fun/badge/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70/katsumitasachiko-afk/boss-line-20261213/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70)
 
-A one-line message to a boss about Monday's phishing test: the promise of a bonus gives the fake email away.
+This entry addresses the boss who praised an employee for avoiding a fake bonus email. Three years of evening “quick questions” have taught the employee to expect a meeting attached to any real reward, turning the phishing success into a complaint about the boss's demands on their time.
 
-> You used 'Your bonus is ready' for Monday's phishing test; I passed because I've met you.
+> You marked me safe for not clicking Monday's 'Your bonus is ready' phishing test; after 3 years of your 6 p.m. 'quick questions,' I knew a real bonus here would arrive with a 40-minute meeting.
 
-Run with Python 3; only the standard library is required:
+Run from the repository with Python 3:
 
 ```sh
 MAKEFUN_OUTPUT_DIR=./output python3 main.py
 ```
 
-Writes the exact 89-character line followed by one newline to `entry.txt`, creating the output directory as needed. `MAKEFUN_OUTPUT_DIR` defaults to `/output`. Output is deterministic and the program uses no network.
+The program creates the destination directory and writes `entry.txt`. Without `MAKEFUN_OUTPUT_DIR`, the destination is `/output`. Python's standard library is sufficient; execution is deterministic and makes no network requests.
 
-MIT licensed; see [LICENSE](LICENSE).
+The artifact uses **194/200 characters**: 193 characters of text and exactly one trailing newline. All characters are ASCII, so the UTF-8 artifact is also 194 bytes.
 
-Built for make.fun: [One Line to Your Boss You'd Never Send](https://make.fun/bounty/u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70).
+License terms are in [LICENSE](LICENSE).
